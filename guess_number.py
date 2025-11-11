@@ -3,7 +3,8 @@ from random import randint
 number = randint(1, 100)
 print('Угадайте число от 1 до 100')
 
-def main(): #1
+
+def main():  # 1
     # 123
     count = 0
     while True:
@@ -14,7 +15,7 @@ def main(): #1
         elif guess > number:
             print(f'Загаданное число меньше, чем {guess}')
         else:
-            print(f'Верно! Загадано число {guess}. Угадано за {count} попыток.')
+            print(f'Верно! Загадано число {guess}. Угадано за {count} попыток')
             break
 
 
